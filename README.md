@@ -2,7 +2,7 @@
 
 Sou profissional de tecnologia com experiência em dados e sistemas: SQL, automação de processos e soluções para problemas operacionais. Na Carglass, comecei como Jovem Aprendiz e fui promovido a Assistente de Sistemas e Dados por projetos que eu mesmo propus. Entre eles, um painel de chamados que reduziu em cerca de 33% os chamados recorrentes e automações que economizam horas de trabalho manual por dia.
 
-Hoje direciono meus estudos e projetos para Engenharia de Dados: pipelines ETL/ELT, modelagem de dados e automações com Python, SQL e dbt. Também estou me aprofundando em Cloud e Databricks.
+Hoje direciono meus estudos e projetos para Engenharia de Dados e Análise de Sistemas: pipelines ETL/ELT, modelagem de dados e automações com Python, SQL e dbt. Também estou me aprofundando em Cloud e Databricks.
 
 Tenho interesse em construir soluções de dados confiáveis, escaláveis e que transformem dados brutos em informação útil para o negócio.
 
