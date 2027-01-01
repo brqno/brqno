@@ -38,6 +38,7 @@ Tenho interesse em construir soluções de dados confiáveis, escaláveis e que 
 * AWS
 * Aprofundando Databricks / Spark
 * Modelagem de dados
+* IA, RAG, Langchain e LlamaIndex
 
 ## 🎯 Objetivos
 
