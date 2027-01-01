@@ -2,7 +2,7 @@
 
 Sou profissional de tecnologia com experiência em dados e sistemas: SQL, automação de processos e soluções para problemas operacionais. Na Carglass, comecei como Jovem Aprendiz e fui promovido a Assistente de Sistemas e Dados por projetos que eu mesmo propus. Entre eles, um painel de chamados que reduziu em cerca de 33% os chamados recorrentes e automações que economizam horas de trabalho manual por dia.
 
-Hoje direciono meus estudos e projetos para Engenharia de Dados e Análise de Sistemas: pipelines ETL/ELT, modelagem de dados e automações com Python, SQL e dbt. Também estou me aprofundando em Cloud e Databricks.
+Hoje direciono meus estudos e projetos para Engenharia de Dados, Análise de Sistemas e IA: pipelines ETL/ELT, modelagem de dados e automações com Python, SQL e dbt. Também estou me aprofundando em Cloud e Databricks.
 
 Tenho interesse em construir soluções de dados confiáveis, escaláveis e que transformem dados brutos em informação útil para o negócio.
 
@@ -22,7 +22,7 @@ Tenho interesse em construir soluções de dados confiáveis, escaláveis e que 
 |---|---|---|
 | [**olist-analytics-pipeline**](https://github.com/brqno/olist-analytics-pipeline) | Pipeline analítico com transformações e armazenamento locais; as marts são exportadas em CSV para o S3, para outros analistas consumirem | Python, dbt, SQL, AWS S3 |
 | [**project_database_brasileirao2023**](https://github.com/brqno/project_database_brasileirao2023) | ELT ponta a ponta do Brasileirão 2023: ingestão via API-Football com verificação de estado (só chama a API se faltar dado), dbt em 3 camadas e modelo estrela para o Power BI | Python, SQL Server, dbt, Power BI |
-| [**fic_data_model_analytic**](https://github.com/brqno/fic_data_model_analytic) | Pipeline didático: gera dados de vendas sintéticos, carrega no SQL Server e modela no dbt para análises de receita, produto, região, vendedor e forma de pagamento | Python, SQLAlchemy, pyodbc, dbt |
+| [**assistant_virtual)support**](https://github.com/brqno/assistant_virtual_support) | Chatbot de suporte técnico baseado em RAG, com ingestão e recuperação de informações em documentos PDF, embeddings multilíngues e armazenamento vetorial no ChromaDB. Permite selecionar bases de conhecimento independentes para processos ou sistemas, utilizando LLM via Groq para gerar respostas contextualizadas a partir da documentação.
 | [**databricks_analysis_project**](https://github.com/brqno/databricks_analysis_project) | Pipeline medalhão (bronze/prata/gold) sobre dados públicos de emendas parlamentares, com carga idempotente por lote, controle de qualidade e modelo estrela, e dashboard em Power BI | Databricks, PySpark, Delta Lake, SQL, Power BI |
 
 ## 💼 Resultados na prática (Carglass)
